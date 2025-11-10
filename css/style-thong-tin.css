@@ -1,0 +1,152 @@
+/*thong-tin.html */
+
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+.container {
+  background: url(/img/Gemini_Generated_Image_hp9m8uhp9m8uhp9m-removebg-preview\ 3.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  backdrop-filter: blur(70px);
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+.content {
+  display: flex;
+}
+.body-content {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  padding: 0 10px;
+}
+.left-content {
+  display: flex;
+  flex-direction: column;
+  margin-top: 25px;
+}
+.btn-setting {
+  width: 324px;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Paytone One;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 36px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  vertical-align: middle;
+  color: rgba(255, 248, 215, 1);
+  background: rgba(255, 126, 214, 0.6);
+  box-shadow: 0px 4px 4px 0px rgba(222, 24, 24, 0.4);
+  border-radius: 18px;
+  margin-left: 30px;
+}
+.box1-left {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 15px;
+  margin-bottom: 56px;
+}
+.box-info {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+.btn-info {
+  width: 295px;
+  height: 67px;
+  background: rgba(255, 215, 215, 0.77);
+  box-shadow: 0px 4px 4px 0px rgba(255, 4, 4, 0.25);
+  border-radius: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Noto Serif Tamil;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 32px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  text-align: center;
+  color: rgba(0, 0, 0, 1);
+}
+.box2-left {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.row-info {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.icon2 {
+  width: 76px;
+  height: 76px;
+  position: relative;
+  left: 30px;
+}
+.icon3 {
+  width: 82px;
+  height: 82px;
+  position: relative;
+  left: 349px;
+}
+.icon4 {
+  width: 85px;
+  height: 85px;
+  position: relative;
+  left: 30px;
+}
+.right-content {
+  display: flex;
+  margin-left: auto;
+  margin-right: 71px;
+  margin-top: 57px;
+  margin-bottom: 53px;
+}
+.body-right-content {
+  display: flex;
+  flex-direction: column;
+  background: rgba(255, 254, 231, 1);
+  width: 729px;
+  height: 600px;
+  border-radius: 30px;
+  gap: 21px;
+  align-items: center;
+  justify-content: center;
+}
+.input-info {
+  display: flex;
+  width: 627px;
+  height: 67px;
+  background-color: rgba(220, 255, 253, 0.88);
+  align-items: center;
+  gap: 129px;
+  border-radius: 20px;
+}
+.icon-info {
+  width: 45px;
+  height: 45px;
+  margin-left: 22px;
+}
+.p-info {
+  font-family: Noto Serif Tamil;
+  font-weight: 400;
+  font-size: 32px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  vertical-align: middle;
+}

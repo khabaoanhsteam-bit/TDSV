@@ -4,20 +4,37 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>TDSV</title>
+
+    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Gotu&family=Monoton&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
-    <link rel="stylesheet" href="css/home.css" />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="home.css" />
+
+    <!-- Clerk -->
+    <script
+        async
+        crossorigin="anonymous"
+        data-clerk-publishable-key="pk_test_ZWFnZXItYmFzcy0zNy5jbGVyay5hY2NvdW50cy5kZXYk"
+        src="https://eager-bass-37.clerk.accounts.dev/npm/@clerk/clerk-js@5/dist/clerk.browser.js">
+    </script>
 </head>
+
 <body>
     <div class="container">
+        <!-- HEADER -->
         <header class="color1">
             <div class="header_top">
                 <div class="header_top_left">
                     <img src="img/logo.png" alt="logo">
                     <span>Nơi mua bán – trao đổi cho sinh viên IUH</span>
                 </div>
+
                 <div class="header_top_right">
                     <i class="fa-solid fa-cart-shopping"></i>
                     <i class="fa-solid fa-bell"></i>
@@ -48,14 +65,16 @@
                     <button class="setting-btn">Setting</button>
                     <div class="dropdown-menu">
                         <a href="#">Tài khoản</a>
-                        <a href="#">Đăng xuất</a>
+                        <a href="#" id="auth-btn">Đăng nhập</a>
                     </div>
                 </div>
             </div>
         </header>
 
+        <!-- HERO -->
         <section class="hero">
             <h1 class="logo">TDSV</h1>
+
             <div class="hero_textbox">
                 <h3>Tiết kiệm hôm nay, chắp cánh tri thức ngày mai</h3>
                 <p class="hero_paragraph">
@@ -66,7 +85,7 @@
 
             <div class="hero_cards">
                 <div class="card"><img src="img/quan_ao.png"><p>Quần áo</p></div>
-                <div class="card"><img src="img/Sach.png"><p>Sách</p></div>
+                <div class="card"><img src="img/isach.png"><p>Sách</p></div>
                 <div class="card"><img src="img/do_dung_khac.png"><p>Đồ Dùng Khác</p></div>
             </div>
 
@@ -77,11 +96,13 @@
             </div>
         </section>
 
+        <!-- SECTION 1: SÁCH -->
         <section class="book-section normal-scroll">
             <div class="title-row">
                 <h2 class="section-title">Sách</h2>
                 <div class="dashed-line"></div>
             </div>
+
             <div class="book-gallery-wrapper">
                 <div class="section right-to-left">
                     <div class="track">
@@ -102,11 +123,13 @@
             </div>
         </section>
 
+        <!-- SECTION 2: QUẦN ÁO -->
         <section class="book-section reverse-scroll">
             <div class="title-row">
                 <div class="dashed-line"></div>
                 <h2 class="section-title">Quần áo</h2>
             </div>
+
             <div class="book-gallery-wrapper">
                 <div class="section left-to-right">
                     <div class="track">
@@ -127,41 +150,46 @@
             </div>
         </section>
 
+        <!-- SECTION 3: ĐỒ DÙNG KHÁC -->
         <section class="book-section normal-scroll">
             <div class="title-row">
                 <h2 class="section-title">Đồ dùng khác</h2>
                 <div class="dashed-line"></div>
             </div>
+
             <div class="book-gallery-wrapper">
                 <div class="section right-to-left">
                     <div class="track">
                         <div class="slide">
-                            <img src="img/Do_dung_khac1.jpg" />
-                            <img src="img/Do_dung_khac2.jpg" />
-                            <img src="img/Do_dung_khac3.jpg" />
-                            <img src="img/Do_dung_khac4.jpg" />
+                            <img src="img/do_dung_khac1.jpg" />
+                            <img src="img/do_dung_khac2.jpg" />
+                            <img src="img/do_dung_khac3.jpg" />
+                            <img src="img/do_dung_khac4.jpg" />
                         </div>
                         <div class="slide">
-                            <img src="img/Do_dung_khac1.jpg" />
-                            <img src="img/Do_dung_khac2.jpg" />
-                            <img src="img/Do_dung_khac3.jpg" />
-                            <img src="img/Do_dung_khac4.jpg" />
+                            <img src="img/do_dung_khac1.jpg" />
+                            <img src="img/do_dung_khac2.jpg" />
+                            <img src="img/do_dung_khac3.jpg" />
+                            <img src="img/do_dung_khac4.jpg" />
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
+        <!-- XEM THÊM -->
         <section class="more">
             <button class="xem-them-btn">XEM THÊM ĐỒ</button>
         </section>
 
+        <!-- FOOTER -->
         <footer class="footer color1">
             <div class="footer-left">
                 <div class="left-info">
                     <h2 class="footer-logo">TDSV</h2>
                     <p>© 2025 TDSV <br> Được phát triển bởi team</p>
                 </div>
+
                 <div class="left-support">
                     <h3>Hỗ trợ</h3>
                     <a href="#">Điều khoản sử dụng</a>
@@ -173,10 +201,10 @@
             <div class="footer-center">
                 <h3>Kết nối với chúng tôi</h3>
                 <div class="social-icons">
-                    <a href="https://facebook.com" target="_blank"><img src="img/facebook-logo (1) 1.png"></a>
-                    <a href="https://instagram.com" target="_blank"><img src="img/instagram (1) 1.png"></a>
-                    <a href="https://youtube.com" target="_blank"><img src="img/youtube 1.png"></a>
-                    <a href="https://github.com" target="_blank"><img src="img/github 1.png"></a>
+                    <a href="#"><img src="img/facebook.png"></a>
+                    <a href="#"><img src="img/instagram.png"></a>
+                    <a href="#"><img src="img/youtube.png"></a>
+                    <a href="#"><img src="img/github.png"></a>
                 </div>
             </div>
 
@@ -190,6 +218,7 @@
         </footer>
     </div>
 
+    <!-- JS: Dropdown + Login/Logout Clerk -->
     <script>
         const btn = document.querySelector('.setting-btn');
         const menu = document.querySelector('.dropdown-menu');
@@ -200,8 +229,29 @@
         });
 
         document.addEventListener('click', () => menu.classList.remove('open'));
+
+        // Clerk login/logout logic
+        window.addEventListener("load", async () => {
+            await Clerk.load();
+
+            const authBtn = document.getElementById("auth-btn");
+
+            function updateAuthBtn() {
+                authBtn.textContent = Clerk.user ? "Đăng xuất" : "Đăng nhập";
+            }
+
+            updateAuthBtn();
+
+            authBtn.addEventListener("click", (e) => {
+                e.preventDefault();
+
+                if (Clerk.user) {
+                    Clerk.signOut({ redirectUrl: "login_page.html" });
+                } else {
+                    window.location.href = "login_page.html";
+                }
+            });
+        });
     </script>
 </body>
 </html>
-
-

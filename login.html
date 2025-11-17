@@ -1,19 +1,43 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-  <meta charset="UTF-8">
-  <title>Đăng nhập</title>
-  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Gotu&family=Monoton&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="login.css" />
+  <title>TDSV - Clerk Login</title>
+
+  <script
+    async
+    crossorigin="anonymous"
+    data-clerk-publishable-key="pk_test_ZWFnZXItYmFzcy0zNy5jbGVyay5hY2NvdW50cy5kZXYk"
+    src="https://eager-bass-37.clerk.accounts.dev/npm/@clerk/clerk-js@5/dist/clerk.browser.js"
+    type="text/javascript">
+  </script>
 </head>
 <body>
-  <div class="auth-container">
-    <h2>Đăng nhập</h2>
-    <input type="text" id="logUser" placeholder="Tên đăng nhập">
-    <input type="password" id="logPass" placeholder="Mật khẩu">
-    <button onclick="login()">Đăng nhập</button>
-    <a href="register.html">Chưa có tài khoản? Đăng ký</a>
-  </div>
+  <header class="navbar">
+    <div class="logo">LOGO</div>
 
-  <script src="script.js"></script>
+    <nav class="menu">
+      <a href="#">Home</a>
+      <a href="#">Services</a>
+      <a href="#">Contact</a>
+      <a href="#">About</a>
+    </nav>
+
+    <div class="login-btn">
+      <a href="#">Login</a>
+    </div>
+  </header>
+
+  <section class="login-section">
+      <div id="clerk-login"></div>  
+  </section>
+
+<script src="login.js"></script>
 </body>
 </html>

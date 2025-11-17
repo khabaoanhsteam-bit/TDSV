@@ -1,5 +1,5 @@
 /* ================================
-   1. RESET & CẤU HÌNH CHUNG
+1. RESET & CẤU HÌNH CHUNG
 ================================ */
 html, body {
     height: 100%;
@@ -40,10 +40,8 @@ body {
     background-color: rgba(143, 96, 192, 0.5);
 }
 
-
-
 /* ================================
-   2. HEADER
+2. HEADER
 ================================ */
 header {
     height: 121px;
@@ -222,10 +220,8 @@ nav ul li a {
     background-color: #f3d9ff;
 }
 
-
-
 /* ================================
-   3. HERO
+3. HERO
 ================================ */
 .hero {
     display: flex;
@@ -329,10 +325,8 @@ nav ul li a {
     height: 45px;
 }
 
-
-
 /* ================================
-   4. BOOK SECTIONS
+4. BOOK SECTIONS
 ================================ */
 .book-section {
     padding: 60px 100px;
@@ -400,10 +394,8 @@ nav ul li a {
     animation: loopRightLeft 20s linear infinite;
 }
 
-
-
 /* ================================
-   5. MORE SECTION
+5. MORE SECTION
 ================================ */
 .more {
     display: flex;
@@ -428,10 +420,8 @@ nav ul li a {
     opacity: 0.9;
 }
 
-
-
 /* ================================
-   6. FOOTER
+6. FOOTER
 ================================ */
 .footer {
     display: flex;
@@ -535,10 +525,8 @@ nav ul li a {
     background: #e63636;
 }
 
-
-
 /* ================================
-   7. RESPONSIVE
+7. RESPONSIVE
 ================================ */
 @media (max-width: 900px) {
     .footer {
@@ -561,10 +549,8 @@ nav ul li a {
     }
 }
 
-
-
 /* ================================
-   8. ANIMATION
+8. ANIMATION
 ================================ */
 @keyframes loopLeftRight {
     from { transform: translateX(-50%); }

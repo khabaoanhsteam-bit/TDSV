@@ -246,13 +246,14 @@
                 e.preventDefault();
 
                 if (Clerk.user) {
-                    Clerk.signOut({ redirectUrl: "login_page.html" });
+                    Clerk.signOut({ redirectUrl: "login.html" });
                 } else {
-                    window.location.href = "login_page.html";
+                    window.location.href = "login.html";
                 }
             });
         });
     </script>
 </body>
 </html>
+
 

@@ -1,3 +1,5 @@
+// ===== HỆ THỐNG DỊCH TỰ ĐỘNG VỚI GOOGLE TRANSLATE API =====
+
 class AutoTranslateManager {
   constructor() {
     this.currentLang = this.getStoredLanguage() || this.detectBrowserLanguage();
@@ -12,6 +14,7 @@ class AutoTranslateManager {
     this.attachEventListeners();
   }
 
+  // ===== TẠO NÚT CHUYỂN NGÔN NGỮ =====
   createLanguageSwitcher() {
     const langSwitcher = document.createElement("div");
     langSwitcher.className = "language-switcher-auto";
@@ -56,10 +59,11 @@ class AutoTranslateManager {
             </div>
         `;
 
+    // Styles
     const style = document.createElement("style");
     style.textContent = `
             .language-switcher-auto {
-                position: absolute !important;
+                position: fixed;
                 top: 150px !important;
                 right: 30px !important;
                 z-index: 99999 !important;
@@ -244,6 +248,7 @@ class AutoTranslateManager {
     document.body.appendChild(langSwitcher);
   }
 
+  // ===== ATTACH EVENT LISTENERS =====
   attachEventListeners() {
     const currentLangBtn = document.getElementById("currentLangBtn");
     const langDropdown = document.getElementById("langDropdown");
@@ -253,6 +258,7 @@ class AutoTranslateManager {
       currentLangBtn.classList.toggle("active");
     });
 
+    // Close dropdown when clicking outside
     document.addEventListener("click", (e) => {
       if (!e.target.closest(".lang-selector")) {
         langDropdown.classList.remove("show");
@@ -260,6 +266,7 @@ class AutoTranslateManager {
       }
     });
 
+    // Language options
     document.querySelectorAll(".lang-option").forEach((btn) => {
       btn.addEventListener("click", async () => {
         const lang = btn.getAttribute("data-lang");
@@ -268,19 +275,25 @@ class AutoTranslateManager {
     });
   }
 
+  // ===== CHUYỂN NGÔN NGỮ =====
   async switchLanguage(targetLang) {
     if (targetLang === this.currentLang) return;
 
+    // Show loading
     this.showLoading(true);
 
     try {
+      // Translate all elements
       await this.translatePage(targetLang);
 
+      // Update current language
       this.currentLang = targetLang;
       this.saveLanguage(targetLang);
 
+      // Update UI
       this.updateLanguageUI(targetLang);
 
+      // Show success notification
       this.showNotification(
         `Translated to ${this.getLanguageName(targetLang)}`,
         "success"
@@ -293,11 +306,13 @@ class AutoTranslateManager {
     }
   }
 
+  // ===== DỊCH TOÀN BỘ TRANG =====
   async translatePage(targetLang) {
     const elements = document.querySelectorAll("[data-translate]");
     const textsToTranslate = [];
     const elementMap = [];
 
+    // Collect all texts
     elements.forEach((element) => {
       const originalText =
         element.getAttribute("data-original") || element.textContent.trim();
@@ -311,11 +326,13 @@ class AutoTranslateManager {
       }
     });
 
+    // Translate in batches
     const batchSize = 10;
     for (let i = 0; i < textsToTranslate.length; i += batchSize) {
       const batch = textsToTranslate.slice(i, i + batchSize);
       const translations = await this.translateBatch(batch, targetLang);
 
+      // Apply translations
       translations.forEach((translation, index) => {
         const element = elementMap[i + index];
         if (element) {
@@ -331,31 +348,37 @@ class AutoTranslateManager {
     }
   }
 
+  // ===== DỊCH BATCH TEXT =====
   async translateBatch(texts, targetLang) {
+    // Check cache first
     const cacheKey = `${texts.join("|")}__${targetLang}`;
     if (this.translationCache[cacheKey]) {
       return this.translationCache[cacheKey];
     }
 
     try {
+      // Use Google Translate API (Free version via MyMemory)
       const promises = texts.map((text) =>
         this.translateText(text, targetLang)
       );
       const translations = await Promise.all(promises);
 
+      // Cache results
       this.translationCache[cacheKey] = translations;
       this.saveCache();
 
       return translations;
     } catch (error) {
       console.error("Batch translation error:", error);
-      return texts;
+      return texts; // Return original texts on error
     }
   }
 
+  // ===== DỊCH SINGLE TEXT =====
   async translateText(text, targetLang) {
     try {
-      const sourceLang = "vi";
+      // Using MyMemory Translation API (Free, no API key needed)
+      const sourceLang = "vi"; // Assume source is Vietnamese
       const url = `https://api.mymemory.translated.net/get?q=${encodeURIComponent(
         text
       )}&langpair=${sourceLang}|${targetLang}`;
@@ -370,10 +393,11 @@ class AutoTranslateManager {
       }
     } catch (error) {
       console.error("Translation error:", error);
-      return text;
+      return text; // Return original text on error
     }
   }
 
+  // ===== ÁP DỤNG NGÔN NGỮ =====
   async applyLanguage(targetLang) {
     if (targetLang !== "vi") {
       await this.translatePage(targetLang);
@@ -381,6 +405,7 @@ class AutoTranslateManager {
     this.updateLanguageUI(targetLang);
   }
 
+  // ===== UPDATE UI =====
   updateLanguageUI(lang) {
     const currentLangBtn = document.getElementById("currentLangBtn");
     if (currentLangBtn) {
@@ -393,6 +418,7 @@ class AutoTranslateManager {
             `;
     }
 
+    // Update active state
     document.querySelectorAll(".lang-option").forEach((btn) => {
       const btnLang = btn.getAttribute("data-lang");
       if (btnLang === lang) {
@@ -420,6 +446,7 @@ class AutoTranslateManager {
     document.documentElement.lang = lang;
   }
 
+  // ===== HELPER FUNCTIONS =====
   getFlagUrl(lang) {
     const flagMap = {
       vi: "vn",
@@ -477,6 +504,7 @@ class AutoTranslateManager {
     }, 2000);
   }
 
+  // ===== CACHE MANAGEMENT =====
   saveCache() {
     try {
       localStorage.setItem(
@@ -511,9 +539,11 @@ class AutoTranslateManager {
   }
 }
 
+// ===== AUTO-INITIALIZE =====
 document.addEventListener("DOMContentLoaded", function () {
   window.autoTranslateManager = new AutoTranslateManager();
 
+  // Auto-mark translatable elements
   document
     .querySelectorAll(
       ".tit-content, .p-content, .p-sec1, .p-sec2, .p-nav, .p-logo, .btn-info, .tit2-content, .tit1-footer, .p-footer, .tit2-footer, .tit3-footer"

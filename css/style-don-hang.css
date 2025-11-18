@@ -24,7 +24,6 @@ body {
   display: flex;
   gap: 32px;
   margin-top: 18px;
-  position: relative;
 }
 .btn-menu {
   width: 75px;
@@ -154,3 +153,4 @@ body {
   color: rgba(0, 0, 0, 1);
   margin-bottom: 20px;
 }
+

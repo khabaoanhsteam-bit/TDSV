@@ -117,7 +117,7 @@
           </div>
           <div class="box2-header">
             <div class="boxicon-header">
-              <a href="gio-hang.html" class="ic1-header">
+              <a href="trang-cua-hang.html" class="ic1-header">
                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
                   <path
                     fill="#7335b6"
@@ -142,16 +142,27 @@
                 </svg>
               </a>
             </div>
-            <a href="thong-tin.html" class="btn-header" data-translate
-              >Cài đặt</a
-            >
+            <div class="btn-header">
+              <button class="btn-header" data-translate>Cài đặt</button>
+              <div class="dropbox">
+                <a href="tai-khoan.html" data-translate>Tài Khoản</a>
+                <a href="trang-cua-hang.html" data-translate>Cửa Hàng</a>
+                <a href="don-hang.html" data-translate>Đơn Mua</a>
+                <a href="" data-translate>Đăng Xuất</a>
+              </div>
+            </div>
           </div>
         </div>
       </div>
 
       <div class="content">
         <div class="box-menu">
-          <a href="#" class="btn-menu" data-translate>Menu</a>
+          <button class="btn-menu" data-translate>Menu</button>
+          <div class="dropbox">
+            <a href="" data-translate>Sản Phẩm Hot</a>
+            <a href="" data-translate>Người Bán Uy tín</a>
+            <a href="" data-translate>Đăng Bán</a>
+          </div>
         </div>
         <div class="body-content">
           <div class="row1">
@@ -169,28 +180,32 @@
             <div class="icon">
               <img src="/img/icon-park-solid_people.svg" alt="icon" />
             </div>
-            <input type="text" placeholder="Tên người dùng" data-translate />
+            <div class="p-content" data-translate>Tên người dùng</div>
           </div>
 
           <div class="row1">
             <div class="icon">
-              <img src="/img/basil_phone-solid.svg" alt="icon" />
+              <img
+                src="/img/basil_phone-solid.svg"
+                style="width: 45px; height: 45px"
+                alt="icon"
+              />
             </div>
-            <input type="text" placeholder="Số điện thoại" data-translate />
+            <div class="p-content" data-translate>Số điện thoại</div>
           </div>
 
           <div class="row1">
             <div class="icon">
               <img src="/img/material-symbols_mail.png" alt="icon" />
             </div>
-            <input type="text" placeholder="Email" data-translate />
+            <div class="p-content" data-translate>Email</div>
           </div>
 
           <div class="row1">
             <div class="icon">
               <img src="/img/tdesign_education-filled.png" alt="icon" />
             </div>
-            <input type="text" placeholder="Mã sinh viên" data-translate />
+            <div class="p-content" data-translate>Mã sinh viên</div>
           </div>
 
           <div class="row2">
@@ -304,5 +319,16 @@
 
     <!-- Load JavaScript -->
     <script src="/js/auto_translate.js"></script>
+    <script>
+      const btn = document.querySelector(".btn-header");
+      const menu = document.querySelector(".dropbox");
+
+      btn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        menu.classList.toggle("open");
+      });
+
+      document.addEventListener("click", () => menu.classList.remove("open"));
+    </script>
   </body>
 </html>

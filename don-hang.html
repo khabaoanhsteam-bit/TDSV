@@ -87,7 +87,7 @@
               </div>
             </div>
             <div class="nav-header">
-              <a href="index.html" class="fa-house">
+              <a href="home.html" class="fa-house">
                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
                   <path
                     fill="#7335b6"
@@ -113,7 +113,7 @@
           </div>
           <div class="box2-header">
             <div class="boxicon-header">
-              <a href="gio-hang.html" class="ic1-header">
+              <a href="trang-cua-hang.html" class="ic1-header">
                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
                   <path
                     fill="#7335b6"
@@ -138,16 +138,27 @@
                 </svg>
               </a>
             </div>
-            <a href="thong-tin.html" class="btn-header" data-translate
-              >Cài đặt</a
-            >
+            <div class="btn-header">
+              <button class="btn-header" data-translate>Cài đặt</button>
+              <div class="dropbox">
+                <a href="tai-khoan.html" data-translate>Tài Khoản</a>
+                <a href="trang-cua-hang.html" data-translate>Cửa Hàng</a>
+                <a href="don-hang.html" data-translate>Đơn Mua</a>
+                <a href="" data-translate>Đăng Xuất</a>
+              </div>
+            </div>
           </div>
         </div>
       </div>
 
       <div class="content">
         <div class="box-menu">
-          <a href="#" class="btn-menu" data-translate>Menu</a>
+          <button class="btn-menu" data-translate>Menu</button>
+          <div class="dropbox">
+            <a href="" data-translate>Sản Phẩm Hot</a>
+            <a href="" data-translate>Người Bán Uy tín</a>
+            <a href="" data-translate>Đăng Bán</a>
+          </div>
           <div class="btn-content" data-translate>Đơn hàng</div>
         </div>
 
@@ -172,6 +183,21 @@
               <a href="#" class="btn1-sec2" data-translate
                 >xác nhận giao dịch</a
               >
+              <a href="#" class="btn2-sec2" data-translate>xóa</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="sec2">
+          <div class="body-sec2">
+            <div class="info-sec2">
+              <div class="icon-sec2">
+                <img src="/img/insert-picture-icon 1.png" alt="img-product" />
+              </div>
+              <div class="p-content" data-translate>mô tả</div>
+            </div>
+            <div class="box-btn">
+              <a href="#" class="btn1-sec2" data-translate>đánh giá</a>
               <a href="#" class="btn2-sec2" data-translate>xóa</a>
             </div>
           </div>
@@ -266,5 +292,16 @@
 
     <!-- Load JavaScript -->
     <script src="/js/auto_translate.js"></script>
+    <script>
+      const btn = document.querySelector(".btn-header");
+      const menu = document.querySelector(".dropbox");
+
+      btn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        menu.classList.toggle("open");
+      });
+
+      document.addEventListener("click", () => menu.classList.remove("open"));
+    </script>
   </body>
 </html>

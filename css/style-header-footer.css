@@ -347,3 +347,6 @@ button {
   display: flex;
   flex-direction: column;
 }
+.box-menu .dropbox {
+  top: 180px;
+}

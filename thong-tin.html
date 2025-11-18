@@ -117,7 +117,7 @@
           </div>
           <div class="box2-header">
             <div class="boxicon-header">
-              <a href="gio-hang.html" class="ic1-header">
+              <a href="trang-cua-hang.html" class="ic1-header">
                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
                   <path
                     fill="#7335b6"
@@ -142,9 +142,15 @@
                 </svg>
               </a>
             </div>
-            <a href="thong-tin.html" class="btn-header" data-translate
-              >Cài đặt</a
-            >
+            <div class="btn-header">
+              <button class="btn-header" data-translate>Cài đặt</button>
+              <div class="dropbox">
+                <a href="tai-khoan.html" data-translate>Tài Khoản</a>
+                <a href="trang-cua-hang.html" data-translate>Cửa Hàng</a>
+                <a href="don-hang.html" data-translate>Đơn Mua</a>
+                <a href="" data-translate>Đăng Xuất</a>
+              </div>
+            </div>
           </div>
         </div>
       </div>
@@ -162,7 +168,9 @@
                 />
               </div>
               <div class="box-info">
-                <a href="#!" class="btn-info" data-translate>Hồ sơ cá nhân</a>
+                <a href="thiet-lap.html" class="btn-info" data-translate
+                  >Hồ sơ cá nhân</a
+                >
                 <a href="tai-khoan.html" class="btn-info" data-translate
                   >Tài khoản</a
                 >
@@ -178,7 +186,9 @@
                   />
                 </div>
                 <div class="box-info">
-                  <a class="btn-info" data-translate>Cửa hàng</a>
+                  <a href="trang-cua-hang.html" class="btn-info" data-translate
+                    >Cửa hàng</a
+                  >
                 </div>
               </div>
               <div class="row-info">
@@ -377,5 +387,16 @@
 
     <!-- Load JavaScript -->
     <script src="/js/auto_translate.js"></script>
+    <script>
+      const btn = document.querySelector(".btn-header");
+      const menu = document.querySelector(".dropbox");
+
+      btn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        menu.classList.toggle("open");
+      });
+
+      document.addEventListener("click", () => menu.classList.remove("open"));
+    </script>
   </body>
 </html>

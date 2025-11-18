@@ -371,6 +371,7 @@ nav ul li a {
     display: flex;
     width: fit-content;
     white-space: nowrap;
+    gap: 20px;
 }
 
 .slide {
@@ -561,3 +562,4 @@ nav ul li a {
     from { transform: translateX(0); }
     to { transform: translateX(-50%); }
 }
+

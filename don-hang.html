@@ -156,7 +156,7 @@
                 <a href="tai-khoan.html" data-translate>Tài Khoản</a>
                 <a href="trang-cua-hang.html" data-translate>Cửa Hàng</a>
                 <a href="don-hang.html" data-translate>Đơn Mua</a>
-                <a href="" data-translate>Đăng Xuất</a>
+                <a href="#" id="auth-btn">Đăng nhập</a>
               </div>
             </div>
           </div>
@@ -314,9 +314,33 @@
       });
 
       document.addEventListener("click", () => menu.classList.remove("open"));
+
+      // Clerk login/logout
+      window.addEventListener("load", async () => {
+        await Clerk.load();
+
+        const authBtn = document.getElementById("auth-btn");
+
+        function updateAuthBtn() {
+          authBtn.textContent = Clerk.user ? "Đăng xuất" : "Đăng nhập";
+        }
+
+        updateAuthBtn();
+
+        authBtn.addEventListener("click", (e) => {
+          e.preventDefault();
+
+          if (Clerk.user) {
+            Clerk.signOut({ redirectUrl: "login.html" });
+          } else {
+            window.location.href = "login.html";
+          }
+        });
+      });
     </script>
   </body>
 </html>
+
 
 
 

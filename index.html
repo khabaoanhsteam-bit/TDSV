@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="vi" data-lang="vi">
+<html lang="vi">
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -27,16 +27,14 @@
 
 <body>
     <div class="container">
+        <!-- HEADER -->
         <header class="color1">
             <div class="header_top">
-
-                <!-- LEFT -->
                 <div class="header_top_left">
-                    <img src="logo.png" alt="logo">
-                    <span data-key="slogan">Nơi mua bán – trao đổi cho sinh viên IUH</span>
+                    <img src="img/logo.png" alt="logo">
+                    <span>Nơi mua bán – trao đổi cho sinh viên IUH</span>
                 </div>
 
-                <!-- RIGHT -->
                 <div class="header_top_right">
                     <i class="fa-solid fa-cart-shopping" onclick="window.location.href='gio-hang.html'"></i>
                     <i class="fa-solid fa-bell" onclick="window.location.href='thong-bao.html'"></i>
@@ -50,69 +48,68 @@
 
                     <nav>
                         <ul>
-                            <li><a href="#" data-key="nav_book">Sách</a></li>
-                            <li><a href="#" data-key="nav_clothes">Quần áo</a></li>
-                            <li><a href="#" data-key="nav_other">Đồ dùng khác</a></li>
+                            <li><a href="#">Sách</a></li>
+                            <li><a href="#">Quần áo</a></li>
+                            <li><a href="#">Đồ dùng khác</a></li>
                         </ul>
                     </nav>
                 </div>
 
                 <div class="header_bottom_middle">
                     <div class="search-box">
-                        <input type="text" placeholder="Tìm kiếm" data-key="search_placeholder" />
+                        <input type="text" placeholder="Tìm kiếm" />
                         <i class="fa-solid fa-magnifying-glass"></i>
                     </div>
                 </div>
 
                 <div class="header_bottom_right">
-                    <button class="setting-btn" data-key="setting_btn">Cài đặt</button>
-
+                    <button class="setting-btn">Setting</button>
                     <div class="dropdown-menu">
-                        <a href="#" data-key="account">Tài khoản</a>
+                        <a href="#" onclick="window.location.href='tai-khoan.html'">Tài khoản</a>
                         <a href="#" id="auth-btn">Đăng nhập</a>
-                        <a href="#" id="lang-switch" data-key="language">Ngôn ngữ: Tiếng Việt</a>
                     </div>
                 </div>
             </div>
         </header>
 
-        <!-- ======================== HERO ======================== -->
+        <!-- HERO -->
         <section class="hero">
             <h1 class="logo">TDSV</h1>
 
             <div class="hero_textbox">
-                <h3 data-key="hero_title">Tiết kiệm hôm nay, chắp cánh tri thức ngày mai</h3>
-                <p class="hero_paragraph" data-key="hero_desc">
+                <h3>Tiết kiệm hôm nay, chắp cánh tri thức ngày mai</h3>
+                <p class="hero_paragraph">
                     Nơi chia sẻ, tặng và trao đổi sách vở, bút, thước,... còn sử dụng tốt.
                     Hoạt động giúp lan tỏa tinh thần tiết kiệm, bảo vệ môi trường và hỗ trợ các bạn sinh viên có hoàn cảnh khó khăn.
                 </p>
             </div>
 
             <div class="hero_cards">
-                <div class="card"><img src="quan_ao.png"><p data-key="card_clothes">Quần áo</p></div>
-                <div class="card"><img src="isach.png"><p data-key="card_books">Sách</p></div>
-                <div class="card"><img src="do_dung_khac.png"><p data-key="card_other">Đồ dùng khác</p></div>
+                <div class="card"><img src="img/quan_ao.png"><p>Quần áo</p></div>
+                <div class="card"><img src="img/Sach.png"><p>Sách</p></div>
+                <div class="card"><img src="img/do_dung_khac.png"><p>Đồ Dùng Khác</p></div>
             </div>
 
             <div class="hot-search">
-                <img src="fire.png" class="fire-icon">
-                <span data-key="hot_search">HOT Tìm Kiếm</span>
-                <img src="fire.png" class="fire-icon">
+                <img src="img/fire.png" class="fire-icon">
+                <span>HOT Tìm Kiếm</span>
+                <img src="img/fire.png" class="fire-icon">
             </div>
         </section>
 
-        <!-- ======================== SECTIONS ======================== -->
+        <!-- SECTION 1: SÁCH -->
         <section class="book-section normal-scroll">
             <div class="title-row">
-                <h2 class="section-title" data-key="sec_book">Sách</h2>
+                <h2 class="section-title">Sách</h2>
                 <div class="dashed-line"></div>
             </div>
+
             <div class="book-gallery-wrapper">
                 <div class="section right-to-left">
                     <div class="track">
                         <div class="slide">
-                            <img src="sach1.jpg" />
-                            <img src="sach2.jpg" />
+                            <img src="img/sach1.jpg" />
+                            <img src="img/sach2.jpg" />
                             <img src="img/sach3.jpg" />
                             <img src="img/sach4.jpg" />
                         </div>
@@ -127,11 +124,13 @@
             </div>
         </section>
 
+        <!-- SECTION 2: QUẦN ÁO -->
         <section class="book-section reverse-scroll">
             <div class="title-row">
                 <div class="dashed-line"></div>
-                <h2 class="section-title" data-key="sec_clothes">Quần áo</h2>
+                <h2 class="section-title">Quần áo</h2>
             </div>
+
             <div class="book-gallery-wrapper">
                 <div class="section left-to-right">
                     <div class="track">
@@ -152,76 +151,76 @@
             </div>
         </section>
 
+        <!-- SECTION 3: ĐỒ DÙNG KHÁC -->
         <section class="book-section normal-scroll">
             <div class="title-row">
-                <h2 class="section-title" data-key="sec_other">Đồ dùng khác</h2>
+                <h2 class="section-title">Đồ dùng khác</h2>
                 <div class="dashed-line"></div>
             </div>
+
             <div class="book-gallery-wrapper">
                 <div class="section right-to-left">
                     <div class="track">
                         <div class="slide">
-                            <img src="img/do_dung_khac1.jpg" />
-                            <img src="img/do_dung_khac2.jpg" />
-                            <img src="img/do_dung_khac3.jpg" />
-                            <img src="img/do_dung_khac4.jpg" />
+                            <img src="img/Do_dung_khac1.jpg" />
+                            <img src="img/Do_dung_khac2.jpg" />
+                            <img src="img/Do_dung_khac3.jpg" />
+                            <img src="img/Do_dung_khac4.jpg" />
                         </div>
                         <div class="slide">
-                            <img src="img/do_dung_khac1.jpg" />
-                            <img src="img/do_dung_khac2.jpg" />
-                            <img src="img/do_dung_khac3.jpg" />
-                            <img src="img/do_dung_khac4.jpg" />
+                            <img src="img/Do_dung_khac1.jpg" />
+                            <img src="img/Do_dung_khac2.jpg" />
+                            <img src="img/Do_dung_khac3.jpg" />
+                            <img src="img/Do_dung_khac4.jpg" />
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
+        <!-- XEM THÊM -->
         <section class="more">
-            <button class="xem-them-btn" data-key="view_more">XEM THÊM ĐỒ</button>
+            <button class="xem-them-btn">XEM THÊM ĐỒ</button>
         </section>
 
-        <!-- ======================== FOOTER ======================== -->
+        <!-- FOOTER -->
         <footer class="footer color1">
             <div class="footer-left">
                 <div class="left-info">
                     <h2 class="footer-logo">TDSV</h2>
-                    <p data-key="footer_desc">© 2025 TDSV <br> Được phát triển bởi team</p>
+                    <p>© 2025 TDSV <br> Được phát triển bởi team</p>
                 </div>
 
                 <div class="left-support">
-                    <h3 data-key="support">Hỗ trợ</h3>
-                    <a href="#" data-key="terms">Điều khoản sử dụng</a>
-                    <a href="#" data-key="privacy">Chính sách bảo mật</a>
-                    <a href="#" data-key="cookies">Cookies</a>
+                    <h3>Hỗ trợ</h3>
+                    <a href="#">Điều khoản sử dụng</a>
+                    <a href="#">Chính sách bảo mật</a>
+                    <a href="#">Cookies</a>
                 </div>
             </div>
 
             <div class="footer-center">
-                <h3 data-key="connect">Kết nối với chúng tôi</h3>
+                <h3>Kết nối với chúng tôi</h3>
                 <div class="social-icons">
-                    <a href="#"><img src="facebook.png"></a>
-                    <a href="#"><img src="instagram.png"></a>
-                    <a href="#"><img src="youtube.png"></a>
-                    <a href="#"><img src="github.png"></a>
+                    <a href="https://www.facebook.com"><img src="img/facebook-logo (1) 1.png"></a>
+                    <a href="https://www.instagram.com"><img src="img/instagram (1) 1.png"></a>
+                    <a href="https://www.youtube.com"><img src="img/youtube 1.png"></a>
+                    <a href="https://github.com"><img src="img/github 1.png"></a>
                 </div>
             </div>
 
             <div class="footer-right">
-                <h3 data-key="subscribe">📬 Đăng kí nhận thông báo</h3>
+                <h3>📬 Đăng kí nhận thông báo</h3>
                 <div class="subscribe-form">
-                    <input type="email" placeholder="Email của bạn" data-key="email_placeholder" />
+                    <input type="email" placeholder="Email của bạn" />
                     <button><i class="fa-solid fa-paper-plane"></i></button>
                 </div>
             </div>
         </footer>
     </div>
 
-    <!-- JS -->
+    <!-- JS: Dropdown + Login/Logout Clerk -->
     <script>
-        /* =========================
-        1. Setting dropdown
-        ==========================*/
         const btn = document.querySelector('.setting-btn');
         const menu = document.querySelector('.dropdown-menu');
 
@@ -232,9 +231,7 @@
 
         document.addEventListener('click', () => menu.classList.remove('open'));
 
-        /* =========================
-        2. Clerk Login / Logout
-        ==========================*/
+        // Clerk login/logout
         window.addEventListener("load", async () => {
             await Clerk.load();
 
@@ -250,100 +247,12 @@
                 e.preventDefault();
 
                 if (Clerk.user) {
-                    Clerk.signOut({ redirectUrl: "login_page.html" });
+                    Clerk.signOut({ redirectUrl: "login.html" });
                 } else {
-                    window.location.href = "login_page.html";
+                    window.location.href = "login.html";
                 }
             });
         });
-
-        /* =========================
-        3. Language Switcher
-        ==========================*/
-        const translations = {
-            vi: {
-                slogan: "Nơi mua bán – trao đổi cho sinh viên IUH",
-                nav_book: "Sách",
-                nav_clothes: "Quần áo",
-                nav_other: "Đồ dùng khác",
-                search_placeholder: "Tìm kiếm",
-                setting_btn: "Cài đặt",
-                account: "Tài khoản",
-                language: "Ngôn ngữ: Tiếng Việt",
-                hero_title: "Tiết kiệm hôm nay, chắp cánh tri thức ngày mai",
-                hero_desc: "Nơi chia sẻ, tặng và trao đổi sách vở, bút, thước,... còn sử dụng tốt. Hoạt động giúp lan tỏa tinh thần tiết kiệm, bảo vệ môi trường và hỗ trợ các bạn sinh viên có hoàn cảnh khó khăn.",
-                card_clothes: "Quần áo",
-                card_books: "Sách",
-                card_other: "Đồ dùng khác",
-                hot_search: "HOT Tìm Kiếm",
-                sec_book: "Sách",
-                sec_clothes: "Quần áo",
-                sec_other: "Đồ dùng khác",
-                view_more: "XEM THÊM ĐỒ",
-                footer_desc: "© 2025 TDSV <br> Được phát triển bởi team",
-                support: "Hỗ trợ",
-                terms: "Điều khoản sử dụng",
-                privacy: "Chính sách bảo mật",
-                cookies: "Cookies",
-                connect: "Kết nối với chúng tôi",
-                subscribe: "📬 Đăng kí nhận thông báo",
-                email_placeholder: "Email của bạn"
-            },
-
-            en: {
-                slogan: "Marketplace for IUH students",
-                nav_book: "Books",
-                nav_clothes: "Clothes",
-                nav_other: "Others",
-                search_placeholder: "Search...",
-                setting_btn: "Settings",
-                account: "Account",
-                language: "Language: English",
-                hero_title: "Save today, build knowledge tomorrow",
-                hero_desc: "A place for sharing, giving, and exchanging usable books and school supplies. Helping spread saving spirit, protect environment, and support students in need.",
-                card_clothes: "Clothes",
-                card_books: "Books",
-                card_other: "Other items",
-                hot_search: "HOT Search",
-                sec_book: "Books",
-                sec_clothes: "Clothes",
-                sec_other: "Other items",
-                view_more: "VIEW MORE ITEMS",
-                footer_desc: "© 2025 TDSV <br> Developed by team",
-                support: "Support",
-                terms: "Terms of use",
-                privacy: "Privacy policy",
-                cookies: "Cookies",
-                connect: "Connect with us",
-                subscribe: "📬 Subscribe for updates",
-                email_placeholder: "Your email"
-            }
-        };
-
-        const langBtn = document.getElementById("lang-switch");
-        const htmlTag = document.documentElement;
-
-        langBtn.addEventListener("click", () => {
-            const current = htmlTag.dataset.lang;
-            const next = current === "vi" ? "en" : "vi";
-            htmlTag.dataset.lang = next;
-
-            updateLanguage(next);
-        });
-
-        function updateLanguage(lang) {
-            document.querySelectorAll("[data-key]").forEach(el => {
-                const key = el.dataset.key;
-
-                if (el.tagName === "INPUT") {
-                    el.placeholder = translations[lang][key];
-                } else {
-                    el.innerHTML = translations[lang][key];
-                }
-            });
-        }
     </script>
-
 </body>
 </html>
-

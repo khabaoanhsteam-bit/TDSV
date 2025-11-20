@@ -14,7 +14,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
 
     <!-- CSS -->
-    <link rel="stylesheet" href="css/home.css" />
+    <link rel="stylesheet" href="home.css" />
 
     <!-- Clerk -->
     <script
@@ -27,24 +27,27 @@
 
 <body>
     <div class="container">
-        <!-- HEADER -->
         <header class="color1">
             <div class="header_top">
+
+                <!-- LEFT -->
                 <div class="header_top_left">
-                    <img src="img/logo.png" alt="logo">
+                    <img src="logo.png" alt="logo">
                     <span>Nơi mua bán – trao đổi cho sinh viên IUH</span>
                 </div>
 
+                <!-- RIGHT -->
                 <div class="header_top_right">
-                    <i class="fa-solid fa-cart-shopping"></i>
-                    <i class="fa-solid fa-bell"></i>
-                    <i class="fa-solid fa-comments"></i>
+                    <i class="fa-solid fa-cart-shopping" onclick="window.location.href='gio-hang.html'"></i>
+                    <i class="fa-solid fa-bell" onclick="window.location.href='thong-bao.html'"></i>
+                    <i class="fa-solid fa-comments" onclick="window.location.href='chat.html'"></i>
                 </div>
             </div>
 
             <div class="header_bottom">
                 <div class="header_bottom_left">
-                    <i class="fa-solid fa-house"></i>
+                    <i class="fa-solid fa-house" onclick="window.location.href='index.html'"></i>
+
                     <nav>
                         <ul>
                             <li><a href="#">Sách</a></li>
@@ -62,7 +65,8 @@
                 </div>
 
                 <div class="header_bottom_right">
-                    <button class="setting-btn">Setting</button>
+                    <button class="setting-btn" onclick="window.location.href='thong-tin.html'">Setting</button>
+
                     <div class="dropdown-menu">
                         <a href="#">Tài khoản</a>
                         <a href="#" id="auth-btn">Đăng nhập</a>
@@ -71,7 +75,7 @@
             </div>
         </header>
 
-        <!-- HERO -->
+        <!-- ======================== HERO ======================== -->
         <section class="hero">
             <h1 class="logo">TDSV</h1>
 
@@ -84,31 +88,30 @@
             </div>
 
             <div class="hero_cards">
-                <div class="card"><img src="img/quan_ao.png"><p>Quần áo</p></div>
-                <div class="card"><img src="img/Sach.png"><p>Sách</p></div>
-                <div class="card"><img src="img/do_dung_khac.png"><p>Đồ Dùng Khác</p></div>
+                <div class="card"><img src="quan_ao.png"><p>Quần áo</p></div>
+                <div class="card"><img src="isach.png"><p>Sách</p></div>
+                <div class="card"><img src="do_dung_khac.png"><p>Đồ Dùng Khác</p></div>
             </div>
 
             <div class="hot-search">
-                <img src="img/fire.png" class="fire-icon">
+                <img src="fire.png" class="fire-icon">
                 <span>HOT Tìm Kiếm</span>
-                <img src="img/fire.png" class="fire-icon">
+                <img src="fire.png" class="fire-icon">
             </div>
         </section>
 
-        <!-- SECTION 1: SÁCH -->
+        <!-- ======================== SECTION 1 ======================== -->
         <section class="book-section normal-scroll">
             <div class="title-row">
                 <h2 class="section-title">Sách</h2>
                 <div class="dashed-line"></div>
             </div>
-
             <div class="book-gallery-wrapper">
                 <div class="section right-to-left">
                     <div class="track">
                         <div class="slide">
-                            <img src="img/sach1.jpg" />
-                            <img src="img/sach2.jpg" />
+                            <img src="sach1.jpg" />
+                            <img src="sach2.jpg" />
                             <img src="img/sach3.jpg" />
                             <img src="img/sach4.jpg" />
                         </div>
@@ -123,13 +126,12 @@
             </div>
         </section>
 
-        <!-- SECTION 2: QUẦN ÁO -->
+        <!-- ======================== SECTION 2 ======================== -->
         <section class="book-section reverse-scroll">
             <div class="title-row">
                 <div class="dashed-line"></div>
                 <h2 class="section-title">Quần áo</h2>
             </div>
-
             <div class="book-gallery-wrapper">
                 <div class="section left-to-right">
                     <div class="track">
@@ -150,39 +152,37 @@
             </div>
         </section>
 
-        <!-- SECTION 3: ĐỒ DÙNG KHÁC -->
+        <!-- ======================== SECTION 3 ======================== -->
         <section class="book-section normal-scroll">
             <div class="title-row">
                 <h2 class="section-title">Đồ dùng khác</h2>
                 <div class="dashed-line"></div>
             </div>
-
             <div class="book-gallery-wrapper">
                 <div class="section right-to-left">
                     <div class="track">
                         <div class="slide">
-                            <img src="img/Do_dung_khac1.jpg" />
-                            <img src="img/Do_dung_khac2.jpg" />
-                            <img src="img/Do_dung_khac3.jpg" />
-                            <img src="img/Do_dung_khac4.jpg" />
+                            <img src="img/do_dung_khac1.jpg" />
+                            <img src="img/do_dung_khac2.jpg" />
+                            <img src="img/do_dung_khac3.jpg" />
+                            <img src="img/do_dung_khac4.jpg" />
                         </div>
                         <div class="slide">
-                            <img src="img/Do_dung_khac1.jpg" />
-                            <img src="img/Do_dung_khac2.jpg" />
-                            <img src="img/Do_dung_khac3.jpg" />
-                            <img src="img/Do_dung_khac4.jpg" />
+                            <img src="img/do_dung_khac1.jpg" />
+                            <img src="img/do_dung_khac2.jpg" />
+                            <img src="img/do_dung_khac3.jpg" />
+                            <img src="img/do_dung_khac4.jpg" />
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- XEM THÊM -->
         <section class="more">
             <button class="xem-them-btn">XEM THÊM ĐỒ</button>
         </section>
 
-        <!-- FOOTER -->
+        <!-- ======================== FOOTER ======================== -->
         <footer class="footer color1">
             <div class="footer-left">
                 <div class="left-info">
@@ -201,10 +201,10 @@
             <div class="footer-center">
                 <h3>Kết nối với chúng tôi</h3>
                 <div class="social-icons">
-                    <a href="https://www.facebook.com"><img src="img/facebook-logo (1) 1.png"></a>
-                    <a href="https://www.instagram.com"><img src="img/instagram (1) 1.png"></a>
-                    <a href="https://www.youtube.com"><img src="img/youtube 1.png"></a>
-                    <a href="https://github.com"><img src="img/github 1.png"></a>
+                    <a href="#"><img src="facebook.png"></a>
+                    <a href="#"><img src="instagram.png"></a>
+                    <a href="#"><img src="youtube.png"></a>
+                    <a href="#"><img src="github.png"></a>
                 </div>
             </div>
 
@@ -218,7 +218,7 @@
         </footer>
     </div>
 
-    <!-- JS: Dropdown + Login/Logout Clerk -->
+    <!-- JS -->
     <script>
         const btn = document.querySelector('.setting-btn');
         const menu = document.querySelector('.dropdown-menu');
@@ -230,7 +230,7 @@
 
         document.addEventListener('click', () => menu.classList.remove('open'));
 
-        // Clerk login/logout logic
+        // Clerk Login / Logout
         window.addEventListener("load", async () => {
             await Clerk.load();
 
@@ -246,19 +246,13 @@
                 e.preventDefault();
 
                 if (Clerk.user) {
-                    Clerk.signOut({ redirectUrl: "login.html" });
+                    Clerk.signOut({ redirectUrl: "login_page.html" });
                 } else {
-                    window.location.href = "login.html";
+                    window.location.href = "login_page.html";
                 }
             });
         });
     </script>
+
 </body>
 </html>
-
-
-
-
-
-
-

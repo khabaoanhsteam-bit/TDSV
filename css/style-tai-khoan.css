@@ -34,7 +34,7 @@ body {
   height: 30px;
   background-color: rgba(236, 206, 238, 1);
   color: rgba(186, 19, 198, 1);
-  font-family: Lemon;
+  font-family: Quicksand;
   font-weight: 400;
   font-style: Regular;
   font-size: 16px;
@@ -73,7 +73,7 @@ body {
   width: 100%;
   height: 67px;
   background-color: rgba(250, 246, 234, 1);
-  font-family: Oswald;
+  font-family: Quicksand;
   font-weight: 400;
   font-style: Regular;
   font-size: 40px;
@@ -83,7 +83,7 @@ body {
   color: rgba(0, 0, 0, 1);
 }
 .tit-content {
-  font-family: Oswald;
+  font-family: Quicksand;
   font-weight: 400;
   font-style: Regular;
   font-size: 48px;
@@ -107,7 +107,7 @@ body {
   align-items: center;
 }
 .tit2-content {
-  font-family: Oswald;
+  font-family: Quicksand;
   font-weight: 700;
   font-style: Bold;
   font-size: 48px;
@@ -116,7 +116,7 @@ body {
   vertical-align: middle;
 }
 .p-content {
-  font-family: Oswald;
+  font-family: Quicksand;
   font-weight: 400;
   font-style: Regular;
   font-size: 40px;
@@ -125,4 +125,3 @@ body {
   vertical-align: middle;
   color: rgba(0, 0, 0, 1);
 }
-

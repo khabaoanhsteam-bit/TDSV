@@ -5,18 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>TDSV</title>
 
-    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Gotu&family=Monoton&display=swap" rel="stylesheet">
 
-    <!-- Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
-
-    <!-- CSS -->
     <link rel="stylesheet" href="css/home.css" />
 
-    <!-- Clerk -->
     <script
         async
         crossorigin="anonymous"
@@ -29,14 +24,11 @@
     <div class="container">
         <header class="color1">
             <div class="header_top">
-
-                <!-- LEFT -->
                 <div class="header_top_left">
-                    <img src="logo.png" alt="logo">
+                    <img src="img/logo.png" alt="logo">
                     <span data-key="slogan">Nơi mua bán – trao đổi cho sinh viên IUH</span>
                 </div>
 
-                <!-- RIGHT -->
                 <div class="header_top_right">
                     <i class="fa-solid fa-cart-shopping" onclick="window.location.href='gio-hang.html'"></i>
                     <i class="fa-solid fa-bell" onclick="window.location.href='thong-bao.html'"></i>
@@ -47,7 +39,6 @@
             <div class="header_bottom">
                 <div class="header_bottom_left">
                     <i class="fa-solid fa-house" onclick="window.location.href='index.html'"></i>
-
                     <nav>
                         <ul>
                             <li><a href="#" data-key="nav_book">Sách</a></li>
@@ -76,10 +67,8 @@
             </div>
         </header>
 
-        <!-- ======================== HERO ======================== -->
         <section class="hero">
             <h1 class="logo">TDSV</h1>
-
             <div class="hero_textbox">
                 <h3 data-key="hero_title">Tiết kiệm hôm nay, chắp cánh tri thức ngày mai</h3>
                 <p class="hero_paragraph" data-key="hero_desc">
@@ -89,19 +78,18 @@
             </div>
 
             <div class="hero_cards">
-                <div class="card"><img src="quan_ao.png"><p data-key="card_clothes">Quần áo</p></div>
-                <div class="card"><img src="isach.png"><p data-key="card_books">Sách</p></div>
-                <div class="card"><img src="do_dung_khac.png"><p data-key="card_other">Đồ dùng khác</p></div>
+                <div class="card"><img src="img/quan_ao.png"><p data-key="card_clothes">Quần áo</p></div>
+                <div class="card"><img src="img/isach.png"><p data-key="card_books">Sách</p></div>
+                <div class="card"><img src="img/do_dung_khac.png"><p data-key="card_other">Đồ dùng khác</p></div>
             </div>
 
             <div class="hot-search">
-                <img src="fire.png" class="fire-icon">
+                <img src="img/fire.png" class="fire-icon">
                 <span data-key="hot_search">HOT Tìm Kiếm</span>
-                <img src="fire.png" class="fire-icon">
+                <img src="img/fire.png" class="fire-icon">
             </div>
         </section>
 
-        <!-- ======================== SECTIONS ======================== -->
         <section class="book-section normal-scroll">
             <div class="title-row">
                 <h2 class="section-title" data-key="sec_book">Sách</h2>
@@ -111,8 +99,8 @@
                 <div class="section right-to-left">
                     <div class="track">
                         <div class="slide">
-                            <img src="sach1.jpg" />
-                            <img src="sach2.jpg" />
+                            <img src="img/sach1.jpg" />
+                            <img src="img/sach2.jpg" />
                             <img src="img/sach3.jpg" />
                             <img src="img/sach4.jpg" />
                         </div>
@@ -181,14 +169,12 @@
             <button class="xem-them-btn" data-key="view_more">XEM THÊM ĐỒ</button>
         </section>
 
-        <!-- ======================== FOOTER ======================== -->
         <footer class="footer color1">
             <div class="footer-left">
                 <div class="left-info">
                     <h2 class="footer-logo">TDSV</h2>
                     <p data-key="footer_desc">© 2025 TDSV <br> Được phát triển bởi team</p>
                 </div>
-
                 <div class="left-support">
                     <h3 data-key="support">Hỗ trợ</h3>
                     <a href="#" data-key="terms">Điều khoản sử dụng</a>
@@ -196,17 +182,15 @@
                     <a href="#" data-key="cookies">Cookies</a>
                 </div>
             </div>
-
             <div class="footer-center">
                 <h3 data-key="connect">Kết nối với chúng tôi</h3>
                 <div class="social-icons">
-                    <a href="#"><img src="facebook.png"></a>
-                    <a href="#"><img src="instagram.png"></a>
-                    <a href="#"><img src="youtube.png"></a>
-                    <a href="#"><img src="github.png"></a>
+                    <a href="#"><img src="img/facebook.png"></a>
+                    <a href="#"><img src="img/instagram.png"></a>
+                    <a href="#"><img src="img/youtube.png"></a>
+                    <a href="#"><img src="img/github.png"></a>
                 </div>
             </div>
-
             <div class="footer-right">
                 <h3 data-key="subscribe">📬 Đăng kí nhận thông báo</h3>
                 <div class="subscribe-form">
@@ -217,11 +201,7 @@
         </footer>
     </div>
 
-    <!-- JS -->
     <script>
-        /* =========================
-        1. Setting dropdown
-        ==========================*/
         const btn = document.querySelector('.setting-btn');
         const menu = document.querySelector('.dropdown-menu');
 
@@ -232,12 +212,8 @@
 
         document.addEventListener('click', () => menu.classList.remove('open'));
 
-        /* =========================
-        2. Clerk Login / Logout
-        ==========================*/
         window.addEventListener("load", async () => {
             await Clerk.load();
-
             const authBtn = document.getElementById("auth-btn");
 
             function updateAuthBtn() {
@@ -248,7 +224,6 @@
 
             authBtn.addEventListener("click", (e) => {
                 e.preventDefault();
-
                 if (Clerk.user) {
                     Clerk.signOut({ redirectUrl: "login_page.html" });
                 } else {
@@ -257,9 +232,6 @@
             });
         });
 
-        /* =========================
-        3. Language Switcher
-        ==========================*/
         const translations = {
             vi: {
                 slogan: "Nơi mua bán – trao đổi cho sinh viên IUH",
@@ -289,7 +261,6 @@
                 subscribe: "📬 Đăng kí nhận thông báo",
                 email_placeholder: "Email của bạn"
             },
-
             en: {
                 slogan: "Marketplace for IUH students",
                 nav_book: "Books",
@@ -327,14 +298,12 @@
             const current = htmlTag.dataset.lang;
             const next = current === "vi" ? "en" : "vi";
             htmlTag.dataset.lang = next;
-
             updateLanguage(next);
         });
 
         function updateLanguage(lang) {
             document.querySelectorAll("[data-key]").forEach(el => {
                 const key = el.dataset.key;
-
                 if (el.tagName === "INPUT") {
                     el.placeholder = translations[lang][key];
                 } else {
@@ -343,7 +312,5 @@
             });
         }
     </script>
-
 </body>
 </html>
-

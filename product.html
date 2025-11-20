@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chi tiết sản phẩm</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Gotu&family=Monoton&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/product.css">
+
+  <!-- Clerk -->
+  <script
+      async
+      crossorigin="anonymous"
+      data-clerk-publishable-key="pk_test_ZWFnZXItYmFzcy0zNy5jbGVyay5hY2NvdW50cy5kZXYk"
+      src="https://eager-bass-37.clerk.accounts.dev/npm/@clerk/clerk-js@5/dist/clerk.browser.js">
+  </script>
+</head>
+
+<body>
+  <div class="container">
+
+    <!-- ================= HEADER (từ index1) ================= -->
+    <header class="color1">
+            <div class="header_top">
+                <div class="header_top_left">
+                    <img src="logo.png" alt="logo">
+                    <span>Nơi mua bán – trao đổi cho sinh viên IUH</span>
+                </div>
+
+                <div class="header_top_right">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <i class="fa-solid fa-bell"></i>
+                    <i class="fa-solid fa-comments"></i>
+                </div>
+            </div>
+
+            <div class="header_bottom">
+                <div class="header_bottom_left">
+                    <i class="fa-solid fa-house"></i>
+                    <nav>
+                        <ul>
+                            <li><a href="#">Sách</a></li>
+                            <li><a href="#">Quần áo</a></li>
+                            <li><a href="#">Đồ dùng khác</a></li>
+                        </ul>
+                    </nav>
+                </div>
+
+                <div class="header_bottom_middle">
+                    <div class="search-box">
+                        <input type="text" placeholder="Tìm kiếm" />
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </div>
+                </div>
+
+                <div class="header_bottom_right">
+                    <button class="setting-btn">Setting</button>
+                    <div class="dropdown-menu">
+                        <a href="#">Tài khoản</a>
+                        <a href="#" id="auth-btn">Đăng nhập</a>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+    <!-- ================= PRODUCT SECTION ================= -->
+    <section class="product-section">
+      <div class="product-container">
+        <div class="product-image"></div>
+
+        <div class="product-info">
+          <h2 class="product-name">Tên sản phẩm</h2>
+
+          <div class="price-rating">
+            <p class="product-price">Giá: 000.000₫</p>
+            <div class="rating-stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-regular fa-star"></i>
+              <span class="rating-count">(123 đánh giá)</span>
+            </div>
+          </div>
+
+          <div class="button-group">
+            <button class="add-cart-button">Thêm vào giỏ hàng</button>
+            <button class="buy-button">Mua ngay</button>
+          </div>
+
+          <div class="seller-box">
+            <div class="seller-avatar"></div>
+            <div class="seller-info">
+              <p class="seller-name">Người bán: <strong>Tên người bán</strong></p>
+              <div class="seller-buttons">
+                <button class="chat-btn">Chat ngay</button>
+                <button class="shop-btn">Xem cửa hàng</button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="product-details">
+        <h3>Chi tiết sản phẩm</h3>
+        <p>Mô tả chi tiết sản phẩm sẽ hiển thị tại đây.</p>
+      </div>
+
+      <div class="related-section">
+        <h3>Sản phẩm cùng cửa hàng</h3>
+        <div class="related-grid">
+          <div class="related-item"></div>
+          <div class="related-item"></div>
+          <div class="related-item"></div>
+        </div>
+      </div>
+
+      <div class="suggest-section">
+        <h3>Bạn có thể thích</h3>
+        <div class="suggest-grid">
+          <div class="suggest-item"></div>
+          <div class="suggest-item"></div>
+          <div class="suggest-item"></div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ================= FOOTER (từ index1) ================= -->
+    <footer class="footer color1">
+      <div class="footer-left">
+          <div class="left-info">
+              <h2 class="footer-logo">TDSV</h2>
+              <p>© 2025 TDSV <br> Được phát triển bởi team</p>
+          </div>
+          <div class="left-support">
+              <h3>Hỗ trợ</h3>
+              <a href="#">Điều khoản sử dụng</a>
+              <a href="#">Chính sách bảo mật</a>
+              <a href="#">Cookies</a>
+          </div>
+      </div>
+
+      <div class="footer-center">
+          <h3>Kết nối với chúng tôi</h3>
+          <div class="social-icons">
+              <a href="#"><img src="facebook.png"></a>
+              <a href="#"><img src="instagram.png"></a>
+              <a href="#"><img src="youtube.png"></a>
+              <a href="#"><img src="github.png"></a>
+          </div>
+      </div>
+
+      <div class="footer-right">
+          <h3>📬 Đăng kí nhận thông báo</h3>
+          <div class="subscribe-form">
+              <input type="email" placeholder="Email của bạn">
+              <button><i class="fa-solid fa-paper-plane"></i></button>
+          </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- JS: Dropdown + Login -->
+  <script>
+      const btn = document.querySelector('.setting-btn');
+      const menu = document.querySelector('.dropdown-menu');
+
+      btn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          menu.classList.toggle('open');
+      });
+
+      document.addEventListener('click', () => menu.classList.remove('open'));
+
+      // Clerk login/logout logic
+      window.addEventListener("load", async () => {
+          await Clerk.load();
+
+          const authBtn = document.getElementById("auth-btn");
+
+          function updateAuthBtn() {
+              if (Clerk.user) {
+                  authBtn.textContent = "Đăng xuất";
+              } else {
+                  authBtn.textContent = "Đăng nhập";
+              }
+          }
+
+          updateAuthBtn();
+
+          authBtn.addEventListener("click", (e) => {
+              e.preventDefault();
+
+              if (Clerk.user) {
+                  Clerk.signOut({ redirectUrl: "login_page.html" });
+              } else {
+                  window.location.href = "login_page.html";
+              }
+          });
+      });
+  </script>
+
+</body>
+</html>

@@ -36,15 +36,16 @@
                 </div>
 
                 <div class="header_top_right">
-                    <i class="fa-solid fa-cart-shopping"></i>
-                    <i class="fa-solid fa-bell"></i>
-                    <i class="fa-solid fa-comments"></i>
+                    <i class="fa-solid fa-cart-shopping" onclick="window.location.href='gio-hang.html'"></i>
+                    <i class="fa-solid fa-bell" onclick="window.location.href='thong-bao.html'"></i>
+                    <i class="fa-solid fa-comments" onclick="window.location.href='chat.html'"></i>
                 </div>
             </div>
 
             <div class="header_bottom">
                 <div class="header_bottom_left">
-                    <i class="fa-solid fa-house"></i>
+                    <i class="fa-solid fa-house" onclick="window.location.href='index.html'"></i>
+
                     <nav>
                         <ul>
                             <li><a href="#">Sách</a></li>
@@ -230,7 +231,7 @@
 
         document.addEventListener('click', () => menu.classList.remove('open'));
 
-        // Clerk login/logout logic
+        // Clerk login/logout
         window.addEventListener("load", async () => {
             await Clerk.load();
 
@@ -255,9 +256,3 @@
     </script>
 </body>
 </html>
-
-
-
-
-
-

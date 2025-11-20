@@ -371,7 +371,6 @@ nav ul li a {
     display: flex;
     width: fit-content;
     white-space: nowrap;
-    gap: 20px;
 }
 
 .slide {
@@ -562,4 +561,20 @@ nav ul li a {
     from { transform: translateX(0); }
     to { transform: translateX(-50%); }
 }
-
+/* ================================
+X. CURSOR POINTER ON HOVER
+================================ */
+button:hover,
+a:hover,
+i:hover,
+.card:hover,
+.slide img:hover,
+.setting-btn:hover,
+.xem-them-btn:hover,
+.social-icons a:hover img,
+.header_top_right i:hover,
+.header_bottom_left i:hover,
+.search-box i:hover,
+.dropdown-menu a:hover {
+    cursor: pointer;
+}

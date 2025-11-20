@@ -30,7 +30,7 @@ body {
   height: 30px;
   background-color: rgba(236, 206, 238, 1);
   color: rgba(186, 19, 198, 1);
-  font-family: Lemon;
+  font-family: Quicksand;
   font-weight: 400;
   font-style: Regular;
   font-size: 16px;
@@ -46,7 +46,7 @@ body {
 }
 .btn-content {
   display: flex;
-  font-family: Paytone One;
+  font-family: Quicksand;
   font-weight: 400;
   font-style: Regular;
   font-size: 36px;
@@ -87,7 +87,7 @@ body {
   height: 38px;
   padding: 9px 26px 9px 26px;
   border-radius: 32px;
-  font-family: Inconsolata;
+  font-family: Quicksand;
   font-weight: 400;
   font-style: Regular;
   font-size: 20px;
@@ -120,7 +120,7 @@ body {
   justify-content: space-between;
 }
 .p-sec1 {
-  font-family: Oswald;
+  font-family: Quicksand;
   font-weight: 700;
   font-style: Bold;
   font-size: 40px;
@@ -149,7 +149,7 @@ body {
   align-items: center;
 }
 .p-content {
-  font-family: Oswald;
+  font-family: Quicksand;
   font-weight: 400;
   font-style: Regular;
   font-size: 32px;
@@ -178,7 +178,7 @@ body {
   align-items: center;
 }
 .p-info2-sec2 {
-  font-family: Oswald;
+  font-family: Quicksand;
   font-weight: 700;
   font-style: Bold;
   font-size: 32px;
@@ -197,7 +197,7 @@ body {
   align-items: center;
   justify-content: center;
   border-radius: 20px;
-  font-family: Oswald;
+  font-family: Quicksand;
   font-weight: 700;
   font-style: Bold;
   font-size: 32px;
@@ -207,4 +207,3 @@ body {
   vertical-align: middle;
   color: rgba(0, 0, 0, 1);
 }
-

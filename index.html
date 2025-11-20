@@ -223,6 +223,9 @@
 
     <!-- JS: Dropdown + Login/Logout Clerk -->
     <script>
+        /* =========================
+        1. Setting dropdown
+        ==========================*/
         const btn = document.querySelector('.setting-btn');
         const menu = document.querySelector('.dropdown-menu');
 
@@ -233,7 +236,9 @@
 
         document.addEventListener('click', () => menu.classList.remove('open'));
 
-        // Clerk login/logout
+        /* =========================
+        2. Clerk Login / Logout
+        ==========================*/
         window.addEventListener("load", async () => {
             await Clerk.load();
 
@@ -249,13 +254,100 @@
                 e.preventDefault();
 
                 if (Clerk.user) {
-                    Clerk.signOut({ redirectUrl: "login.html" });
+                    Clerk.signOut({ redirectUrl: "login_page.html" });
                 } else {
-                    window.location.href = "login.html";
+                    window.location.href = "login_page.html";
                 }
             });
         });
+
+        /* =========================
+        3. Language Switcher
+        ==========================*/
+        const translations = {
+            vi: {
+                slogan: "Nơi mua bán – trao đổi cho sinh viên IUH",
+                nav_book: "Sách",
+                nav_clothes: "Quần áo",
+                nav_other: "Đồ dùng khác",
+                search_placeholder: "Tìm kiếm",
+                setting_btn: "Cài đặt",
+                account: "Tài khoản",
+                language: "Ngôn ngữ: Tiếng Việt",
+                hero_title: "Tiết kiệm hôm nay, chắp cánh tri thức ngày mai",
+                hero_desc: "Nơi chia sẻ, tặng và trao đổi sách vở, bút, thước,... còn sử dụng tốt. Hoạt động giúp lan tỏa tinh thần tiết kiệm, bảo vệ môi trường và hỗ trợ các bạn sinh viên có hoàn cảnh khó khăn.",
+                card_clothes: "Quần áo",
+                card_books: "Sách",
+                card_other: "Đồ dùng khác",
+                hot_search: "HOT Tìm Kiếm",
+                sec_book: "Sách",
+                sec_clothes: "Quần áo",
+                sec_other: "Đồ dùng khác",
+                view_more: "XEM THÊM ĐỒ",
+                footer_desc: "© 2025 TDSV <br> Được phát triển bởi team",
+                support: "Hỗ trợ",
+                terms: "Điều khoản sử dụng",
+                privacy: "Chính sách bảo mật",
+                cookies: "Cookies",
+                connect: "Kết nối với chúng tôi",
+                subscribe: "📬 Đăng kí nhận thông báo",
+                email_placeholder: "Email của bạn"
+            },
+
+            en: {
+                slogan: "Marketplace for IUH students",
+                nav_book: "Books",
+                nav_clothes: "Clothes",
+                nav_other: "Others",
+                search_placeholder: "Search...",
+                setting_btn: "Settings",
+                account: "Account",
+                language: "Language: English",
+                hero_title: "Save today, build knowledge tomorrow",
+                hero_desc: "A place for sharing, giving, and exchanging usable books and school supplies. Helping spread saving spirit, protect environment, and support students in need.",
+                card_clothes: "Clothes",
+                card_books: "Books",
+                card_other: "Other items",
+                hot_search: "HOT Search",
+                sec_book: "Books",
+                sec_clothes: "Clothes",
+                sec_other: "Other items",
+                view_more: "VIEW MORE ITEMS",
+                footer_desc: "© 2025 TDSV <br> Developed by team",
+                support: "Support",
+                terms: "Terms of use",
+                privacy: "Privacy policy",
+                cookies: "Cookies",
+                connect: "Connect with us",
+                subscribe: "📬 Subscribe for updates",
+                email_placeholder: "Your email"
+            }
+        };
+
+        const langBtn = document.getElementById("lang-switch");
+        const htmlTag = document.documentElement;
+
+        langBtn.addEventListener("click", () => {
+            const current = htmlTag.dataset.lang;
+            const next = current === "vi" ? "en" : "vi";
+            htmlTag.dataset.lang = next;
+
+            updateLanguage(next);
+        });
+
+        function updateLanguage(lang) {
+            document.querySelectorAll("[data-key]").forEach(el => {
+                const key = el.dataset.key;
+
+                if (el.tagName === "INPUT") {
+                    el.placeholder = translations[lang][key];
+                } else {
+                    el.innerHTML = translations[lang][key];
+                }
+            });
+        }
     </script>
 </body>
 </html>
+
 

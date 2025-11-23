@@ -202,7 +202,6 @@ footer {
 .info-left img {
   width: 60px;
   height: 60px;
-  background-color: black;
   border-radius: 8px;
 }
 
@@ -556,4 +555,5 @@ nav ul li a {
 
 .subscribe-form button:hover {
     background: #e63636;
+
 }

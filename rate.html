@@ -137,8 +137,43 @@
       </div>
     </footer>
   </div>
+   <script>
+        const btn = document.querySelector('.setting-btn');
+        const menu = document.querySelector('.dropdown-menu');
+
+        btn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            menu.classList.toggle('open');
+        });
+
+        document.addEventListener('click', () => menu.classList.remove('open'));
+
+        // Clerk login/logout
+        window.addEventListener("load", async () => {
+            await Clerk.load();
+
+            const authBtn = document.getElementById("auth-btn");
+
+            function updateAuthBtn() {
+                authBtn.textContent = Clerk.user ? "Đăng xuất" : "Đăng nhập";
+            }
+
+            updateAuthBtn();
+
+            authBtn.addEventListener("click", (e) => {
+                e.preventDefault();
+
+                if (Clerk.user) {
+                    Clerk.signOut({ redirectUrl: "login.html" });
+                } else {
+                    window.location.href = "login.html";
+                }
+            });
+        });
+    </script>
 </body>
 </html>
+
 
 
 
